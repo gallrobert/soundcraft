@@ -14,8 +14,6 @@ on:
       - .github/workflows/freebsd.yml
       - packaging/freebsd/**
       - packaging/env.sh
-  schedule:
-    - cron: "47 3 * * *"
   workflow_dispatch:
 
 concurrency:
